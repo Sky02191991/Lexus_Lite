@@ -1,0 +1,53 @@
+"C:\Program Files\Google\Chrome\Application\chrome.exe" --remote-debugging-port=9222 --user-data-dir="C:\temp\chrome_dev"
+
+
+ollama run llama3
+
+pip install playwright
+playwright install chromium
+pip install playwright-stealth
+pip install tqdm
+
+
+
+
+
+
+
+
+
+
+
+Nexus_Lite 戰時開發時間表 (4/15 - 5/31)
+第一階段：資料來源快攻 (4/15 - 4/30)
+目標： 拿到可以被 AI 處理的原始資料。
+
+關鍵任務：
+
+OSM 批次抓取： 花 2 天寫好 script，把大台北地區所有標註為餐飲的點位一次抓下來存入 CSV。
+
+爬蟲引擎 (爬 3 大平台)： 鎖定外送平台網頁版。不求美觀，只要能抓到「店名、價格、地址」。
+
+本機 AI 部署： 今天就裝好 Ollama (Llama-3-8B)，這台機器跑 8B 是秒回。
+
+第二階段：AI 核心與 Merge 邏輯 (5/1 - 5/15)
+目標： 這是你之前卡關最久的地方，直接用 AI 暴力破解。
+
+關鍵任務：
+
+AI Matcher： 寫一個 Python 函數，把 OSM 座標、熊貓店名、Uber 地址丟給 Llama-3，讓它回傳一個 True/False 判定。
+
+菜單標準化： 利用 LLM 把雜亂的爬蟲文字轉成 {"品項": 價格} 的標準 JSON。
+
+里程碑： 5/15 前，資料庫裡每一間店都應該有「全平台價格對照」。
+
+第三階段：決策引擎與 UI 整合 (5/16 - 5/31)
+目標： 做出能用的軟體並進行展示。
+
+關鍵任務：
+
+最省錢演算法： 寫一段邏輯，疊加「外送費、信用卡、平台折價券」。
+
+FastAPI / Streamlit 展示： 做一個網頁搜尋框，輸入「牛肉麵」，下方自動列出這區哪家最划算、在哪個平台訂最省。
+
+具身智慧 (加分項)： 連動你的 AMR 機器人。

@@ -1,0 +1,216 @@
+[
+    {
+        "search_target": "王小二牛肉麵",
+        "actual_name": "貴全牛肉",
+        "menu_items": [
+            "暢銷商品 | 查看全部 | $0 | *支持環保 減少使用塑膠袋 幫把肉肉外袋換成用環保紙袋(免費) | $300 | 台灣生鮮牛腱/一份/一台斤600g±10% | $54 | 紅燒牛肉豆瓣醬 | $14 | 滷包3包 | $600 | 牛五花肉片/一份/一台斤600g±10% | $410 | 小羔羊羊肉火鍋片(500g) | $520 | ❁黑豬梅花豬肉火鍋片/一份/一台斤600g±10% | $100 | 台灣生鮮牛大骨/一份/一台斤600g±10% | $360 | 澳洲冷凍牛肋條/一份/一台斤600g±10% | $1,150 | 美國安格斯無骨牛小排/可選火鍋片/一份/一台斤600g±10% | $300 | ✿台灣生鮮半筋半肉/一份/一台斤600g±10% | $280 | 澳洲冷凍牛肉片/一份/一台斤600g±10% | $330 | 台灣生鮮牛筋/一份/一台斤600g±10% | $230 | ✿台灣生鮮牛肉片/一份/半台斤300g±10% | $360 | 澳洲冷凍腱子心/一份/一台斤600g±10%",
+            "$0 | *支持環保 減少使用塑膠袋 幫把肉肉外袋換成用環保紙袋(免費) | $300 | 台灣生鮮牛腱/一份/一台斤600g±10% | $54 | 紅燒牛肉豆瓣醬 | $14 | 滷包3包 | $600 | 牛五花肉片/一份/一台斤600g±10% | $410 | 小羔羊羊肉火鍋片(500g) | $520 | ❁黑豬梅花豬肉火鍋片/一份/一台斤600g±10% | $100 | 台灣生鮮牛大骨/一份/一台斤600g±10% | $360 | 澳洲冷凍牛肋條/一份/一台斤600g±10% | $1,150 | 美國安格斯無骨牛小排/可選火鍋片/一份/一台斤600g±10% | $300 | ✿台灣生鮮半筋半肉/一份/一台斤600g±10% | $280 | 澳洲冷凍牛肉片/一份/一台斤600g±10% | $330 | 台灣生鮮牛筋/一份/一台斤600g±10% | $230 | ✿台灣生鮮牛肉片/一份/半台斤300g±10% | $360 | 澳洲冷凍腱子心/一份/一台斤600g±10%",
+            "$0 | *支持環保 減少使用塑膠袋 幫把肉肉外袋換成用環保紙袋(免費)",
+            "$0 | *支持環保 減少使用塑膠袋 幫把肉肉外袋換成用環保紙袋(免費)",
+            "$0 | *支持環保 減少使用塑膠袋 幫把肉肉外袋換成用環保紙袋(免費)"
+        ],
+        "ai_analysis": {
+            "results": [
+                {
+                    "item": "台灣生鮮牛腱",
+                    "price": 300
+                },
+                {
+                    "item": "紅燒牛肉豆瓣醬",
+                    "price": 54
+                },
+                {
+                    "item": "滷包3包",
+                    "price": 14
+                },
+                {
+                    "item": "牛五花肉片",
+                    "price": 410
+                },
+                {
+                    "item": "小羔羊羊肉火鍋片(500g)",
+                    "price": 520
+                },
+                {
+                    "item": "❁黑豬梅花豬肉火鍋片",
+                    "price": 100
+                },
+                {
+                    "item": "台灣生鮮牛大骨",
+                    "price": 360
+                },
+                {
+                    "item": "澳洲冷凍腱子心",
+                    "price": 1,
+                    "{}150": ""
+                }
+            ]
+        }
+    },
+    {
+        "search_target": "三商巧福",
+        "actual_name": "三商巧福PLUS-新店建國店4A01",
+        "menu_items": [
+            "排名第 1 多的按讚數 | 番茄牛肉麵 Beef Soup Noodles with Tomato | $295 | 排名第 2 多的按讚數 | 雙人經濟 C Sharing Combo C for Two | $460 | 排名第 3 多的按讚數 | 雙人經濟 B Sharing Combo B for Two | $460 | 牛肉炸醬麵 Soybean Paste Noodles with Beef | $205 | 叻沙牛肉麵 Laksa Beef Soup Noodles | $295 | 蘭州雙寶牛肉拉麵 Lanzhou Assorted Beef Soup Ramen | $315 | 牛三寶牛肉麵 Assorted Beef Soup Noodles | $310 | 雙人豐盛 A Sharing Combo A for Two | $495 | 現燙青菜 Blanched Vegetables | $45 | 清燉牛肉麵 Stewed Beef Soup Noodles | $285 | 滷筍絲 Braised Shredded Bamboo Shoot | $55 | 紅燒排骨飯 Braised Pork Ribs Rice | $250 | 原滷豆干 Original Braised Tofu Curd | $45 | 涼拌雲耳 Cold Fungus | $45",
+            "排名第 1 多的按讚數 | 番茄牛肉麵 Beef Soup Noodles with Tomato | $295",
+            "排名第 1 多的按讚數 | 番茄牛肉麵 Beef Soup Noodles with Tomato | $295",
+            "番茄牛肉麵 Beef Soup Noodles with Tomato | $295",
+            "番茄牛肉麵 Beef Soup Noodles with Tomato | $295"
+        ],
+        "ai_analysis": {
+            "results": [
+                {
+                    "item": "番茄牛肉麵",
+                    "price": 295
+                },
+                {
+                    "item": "雙人經濟 C Sharing Combo C for Two",
+                    "price": 460
+                },
+                {
+                    "item": "雙人經濟 B Sharing Combo B for Two",
+                    "price": 460
+                },
+                {
+                    "item": "牛肉炸醬麵",
+                    "price": 205
+                },
+                {
+                    "item": "叻沙牛肉麵",
+                    "price": 295
+                },
+                {
+                    "item": "蘭州雙寶牛肉拉麵",
+                    "price": 315
+                },
+                {
+                    "item": "牛三寶牛肉麵",
+                    "price": 310
+                },
+                {
+                    "item": "雙人豐盛 A Sharing Combo A for Two",
+                    "price": 495
+                },
+                {
+                    "item": "現燙青菜",
+                    "price": 45
+                },
+                {
+                    "item": "清燉牛肉麵",
+                    "price": 285
+                },
+                {
+                    "item": "滷筍絲",
+                    "price": 55
+                },
+                {
+                    "item": "紅燒排骨飯",
+                    "price": 250
+                },
+                {
+                    "item": "原滷豆干",
+                    "price": 45
+                },
+                {
+                    "item": "涼拌雲耳",
+                    "price": 45
+                }
+            ]
+        }
+    },
+    {
+        "search_target": "八方雲集",
+        "actual_name": "八方雲集 中和新生店",
+        "menu_items": [
+            "排名第 1 多的按讚數 | 招牌鍋貼 Signature Pan-Fried Dumplings | $93 •  97% (14614) | 排名第 2 多的按讚數 | 韓式辣味鍋貼 Korean Spicy Pan-Fried Dumplings | $93 •  96% (10242) | 排名第 3 多的按讚數 | 鮮蝦水餃 Shrimp Dumplings | $112 •  96% (331) | 韭菜水餃 Chive Dumplings | $93 •  97% (3262) | 招牌水餃 Signature Dumplings | $93 •  98% (6407) | 玉米鍋貼 Pan-Fried Corn Dumplings | $93 •  97% (3253) | 韓式辣味水餃 Korean Spicy Dumplings | $93 •  97% (1831) | 滷蛋拼豆干 Braised Egg and Tofu Curd | $52 •  94% (119) | 韭菜鍋貼 Pan-Fried Chive Dumplings | $93 •  97% (4251) | 招牌乾麵 Special Dried Noodles | $75 •  97% (2866) | 紹辣乾麵 Spicy Dried Noodles | $80 •  96% (1463) | 紅油珍珠抄手 Pork Wonton in Chili Oil | $80 •  97% (1489) | 古早味乾麵 Traditional Dried Noodles | $60 •  96% (1957) | 玉米水餃 Corn Dumplings | $93 •  98% (2547) | 皮蛋豆腐 Tofu with Century Egg | $60 •  96% (1157) | 咖哩鍋貼 Pan-Fried Curry Dumplings | $93 | 豬頭皮拼滷蛋 Pig Scalp and Braised Egg | $52 | 原塊花枝魚丸湯 Cuttlefish Ball Soup | $55 •  100% (90) | 紅燒牛肉麵 Braised Beef Noodle Soup | $220 •  94% (2170) | 金牌紅燒牛肉冬粉 Braised Beef Cellophane Noodle Soup | $220 •  95% (1001)",
+            "排名第 1 多的按讚數 | 招牌鍋貼 Signature Pan-Fried Dumplings | $93 •  97% (14614)",
+            "排名第 1 多的按讚數 | 招牌鍋貼 Signature Pan-Fried Dumplings | $93 •  97% (14614)",
+            "招牌鍋貼 Signature Pan-Fried Dumplings | $93 •  97% (14614)",
+            "招牌鍋貼 Signature Pan-Fried Dumplings | $93 •  97% (14614)"
+        ],
+        "ai_analysis": {
+            "results": [
+                {
+                    "item": "招牌鍋貼",
+                    "price": 93
+                },
+                {
+                    "item": "韓式辣味鍋貼",
+                    "price": 93
+                },
+                {
+                    "item": "鮮蝦水餃",
+                    "price": 112
+                },
+                {
+                    "item": "韭菜水餃",
+                    "price": 93
+                },
+                {
+                    "item": "招牌水餃",
+                    "price": 93
+                },
+                {
+                    "item": "玉米鍋貼",
+                    "price": 93
+                },
+                {
+                    "item": "韓式辣味水餃",
+                    "price": 93
+                },
+                {
+                    "item": "滷蛋拼豆干",
+                    "price": 52
+                },
+                {
+                    "item": "韭菜鍋貼",
+                    "price": 93
+                },
+                {
+                    "item": "招牌乾麵",
+                    "price": 75
+                },
+                {
+                    "item": "紹辣乾麵",
+                    "price": 80
+                },
+                {
+                    "item": "紅油珍珠抄手",
+                    "price": 80
+                },
+                {
+                    "item": "古早味乾麵",
+                    "price": 60
+                },
+                {
+                    "item": "玉米水餃",
+                    "price": 93
+                },
+                {
+                    "item": "皮蛋豆腐",
+                    "price": 60
+                },
+                {
+                    "item": "咖哩鍋貼",
+                    "price": 93
+                },
+                {
+                    "item": "豬頭皮拼滷蛋",
+                    "price": 52
+                },
+                {
+                    "item": "原塊花枝魚丸湯",
+                    "price": 55
+                },
+                {
+                    "item": "紅燒牛肉麵",
+                    "price": 220
+                },
+                {
+                    "item": "金牌紅燒牛肉冬粉",
+                    "price": 220
+                }
+            ]
+        }
+    }
+]
