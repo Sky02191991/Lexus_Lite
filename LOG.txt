@@ -1,0 +1,17 @@
+# Nexus_Lite 戰時待辦清單 (Updated: 2026-04-21)
+
+[!!!] 優先級高：Git 同步與路徑修復
+- [ ] 執行 git pull origin main --rebase (解決遠端衝突)
+- [ ] 執行 git push -u origin main
+- [ ] 將 search_all.py 與 LLM_process.py 內的絕對路徑 (C:\sky\...) 改為相對路徑 (os.path.join)
+
+[Phase 1] 資料來源快攻 (收尾階段)
+- [ ] 整合 OSM 抓取腳本 (放入 core/osm_extractor.py)
+- [ ] 執行 OSM 抓取，確認資料庫與爬蟲資料能對上經緯度
+
+[Phase 2] AI 核心與 Merge (衝刺階段)
+- [ ] 建立 AI Matcher 測試環境 (讀取 OSM CSV + Uber JSON)
+- [ ] 優化 AI Prompt：針對 "澳洲冷凍腱子心" 等千分位與單位混亂問題進行除錯
+
+[Phase 3] 預備區
+- [ ] 評估：信用卡回饋與外送折扣的參數結構 (為演算法準備)
