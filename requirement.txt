@@ -14,6 +14,79 @@ pip install tqdm
 
 
 
+資料夾按右鍵 Git Bash Her
+# 點號代表「目前資料夾下的所有變動」
+git stash
+git pull origin master --rebase
+git add .
+git commit -m "###說明###"
+git push origin master
+git push origin master -f #強行覆蓋
+上面為update上傳至git
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+🧪 步驟 2：測試「手」（爬蟲抓取）
+先讓爬蟲去外面抓原始資料回來。
+
+開啟 Chrome 偵測模式（這步最重要，忘了會報錯）：
+
+關閉所有 Chrome 視窗。
+
+按下 Win + R，輸入：
+chrome.exe --remote-debugging-port=9222 --user-data-dir="C:\temp\chrome_dev"
+
+執行腳本：
+
+Bash
+cd /c/sky/Lexus_lite/LL/core
+python search_all.py
+檢查結果：
+
+看看 LL/data/raw/ 資料夾下有沒有出現 raw_menu_data.json。
+
+打開它，確認裡面有「三商巧福」或「八方雲集」的菜單文字。
+
+🧪 步驟 3：測試「腦」（AI 加工）
+讓 AI 把剛才抓下來的亂碼轉成漂亮的報表。
+
+確認 Ollama 已啟動：
+
+打開終端機輸入 ollama list，確認看到 llama3 在名單中。
+
+執行腳本：
+
+Bash
+python LLM_process.py
+檢查最終成果：
+
+去 LL/data/processed/ 查看 final_comparison_report.json。
+
+大成功標誌：看到 JSON 裡面有 {"item": "...", "price": ...} 的結構。
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -51,3 +124,13 @@ AI Matcher： 寫一個 Python 函數，把 OSM 座標、熊貓店名、Uber 地
 FastAPI / Streamlit 展示： 做一個網頁搜尋框，輸入「牛肉麵」，下方自動列出這區哪家最划算、在哪個平台訂最省。
 
 具身智慧 (加分項)： 連動你的 AMR 機器人。
+
+
+
+
+
+# 1. 解決 remote 包含 README/gitignore 的問題
+git pull origin main --rebase
+
+# 2. 正式推送代碼
+git push -u origin main
